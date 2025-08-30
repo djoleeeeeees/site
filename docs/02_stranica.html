@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Едукативна платформа за студенте Геодетског одсека</title>
+  <link rel="stylesheet" href="02_styleStranice.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+  <!-- Početni ekran -->
+  <section class="stranica">
+    <h1>Едукативна платформа за студенте Геодетског одсека</h1>
+    <div class="navigacija-nav">
+      <a href="#pocetna">Почетна</a>
+      <a href="#opis">Опис</a>
+      <a href="#materijali">Материјали</a>
+      <a href="#pitanja">Честа питања</a>
+      <a href="#kontakt">Контакт</a>
+    </div>
+  </section>
+
+  <main>
+    <!-- Sekcija Početna -->
+    <section id="pocetna" class="pocetna-section">
+      <div class="pocetna-container">
+        <div class="pocetna-text">
+          <h2>Добродошли на Едукативну платформу за студенте Геодетског одсека!</h2>
+          <p>Овде се традиционално знање сусреће са савременим технологијама. Платформа омогућава студентима да уче, истражују и развијају вештине у области геодезије, ГИС-а, фотограметрије и сателитских снимака.</p>
+          <p>Било да желите да усавршите практичне технике мерења, анализу простора или креирање дигиталних мапа, наша платформа је ваш водич кроз сложени свет геопростора.</p>
+          <a href="#materijali" class="cta-btn">Почни са учењем</a>
+        </div>
+        <div class="pocetna-image">
+          <img src="Slike/pocetna.jpg" alt="Ilustracija Geodezija" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcija Opis -->
+    <section id="opis">
+      <h2>О платформи</h2>
+      <h3>
+        Геодезија је широка и сложена наука која у себи носи различите правце развоја и деловања. Њена вредност огледа се у томе што повезује теорију и праксу, омогућавајући да се простор око нас разуме, мери и обликује на поуздан начин. У њој се преплићу традиција и модерне технологије, што јој даје посебну снагу и чини је незаменљивом у свакодневном животу и развоју друштва.
+        <br>Едукативна платформа за студенте Геодетског одсека омогућава приступ материјалима и вежбама из различитих области геодезије. Платформа комбинује традиционално знање са савременим технологијама, пружајући студентима практичне и теоријске ресурсе. Интерактивни садржаји као што су мапе, дијаграми и поп-уп објашњења појмова чине учење динамичним и занимљивим. Циљ је да студентима олакша учење, развој вештина и боље разумевање геопростора.
+      </h3>
+
+      <!-- Flip grid -->
+      <div class="flip-grid">
+        <!-- 1 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika1.jpg" alt="Inženjerska geodezija">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Инжењерска геодезија бави се прецизним мерењима приликом пројектовања и реализацији пројеката у многим областима.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika2.jpg" alt="GIS">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Геоинформатика се бави струуктуром и садржајем просторних података као и начинима њиховог прикупљања, моделовања, складиштења, анализе, обраде, презентације и дељења у оквиру дигиталног система.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika3.jpg" alt="Fotogrametrija">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Фотограметрија представља науку, уметност и технологију за добијање поузданих информација о објектима реалног света и окружењу кроз процес снимања, мерења и интерпретације фотографских снимака и узорака регистрованог зрачења електромагнетске енергије и других феномена.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika4.jpg" alt="Katastar">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Катастар непокретности је јавни регистар (јавна књига) која представља основну евиденцију о непокретностима и правима на њима. У катастар непокретности уписују се подаци о непокретностима и правима на њима која се стичу, преносе, ограничавају и престају уписом у катастар непокретности.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 5 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika5.jpg" alt="Fizicka geodezija">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Физичка геодезија је област геодезије која се бави одређивањем поља силе Земљине теже при чему се користе три основна концепта/појма/површи а то су: физичка површ тела Земље, геоид и елипсоид.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 6 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika6.jpg" alt="Menadzment">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Менаџмент у геодезији је организација, планирање и координација свих геодетских послова и ресурса ради ефикасног извођења пројеката. Он повезује техничка знања са управљачким вештинама, како би се обезбедила тачност, рокови и поуздан резултат.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 7 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika7.jpg" alt="Kartografija">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Картографија је уметност и наука прављења карата. Картографија укључује процес производње карте који се одвија на филозофским и теоријским основама прављења карата. Картограф је неко ко дизајнира и припрема карту за дистрибуцију.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 8 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika8.jpg" alt="Modelovanje">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Математичка обрада и моделовање података геодетских мерења представља поступак претварања прикупљених мерења у поуздане и тачне резултате. Кроз примену математичких метода и модела анализирају се грешке, израчунавају корекције и одређује поузданост добијених вредности. На тај начин обезбеђује се да резултати мерења верно одражавају стварно стање простора и могу се сигурно користити у пракси.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+        <!-- 9 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="Slike/slika9.jpg" alt="Premer">
+              <span class="flip-btn">+</span>
+            </div>
+            <div class="flip-card-back">
+              <p>Геодетски премер представља област геодезије која се бави организованим прикупљањем података о појавама и објектима на површи Земље за решавање практичних задатака као што су израда геодетских планова и карата или планирање и изградња инжењерских објеката.</p>
+              <span class="flip-btn-back">+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materijali -->
+    <section id="materijali">
+      <h2>Материјали</h2>
+      <h3>Секција је још у фази припреме...</h3>
+      <div class="materials-row">
+        <a href="https://web1.grf.bg.ac.rs/p/learning/predavanja_2021_1664875273282.pdf" target="_blank" class="material-item">
+          <img src="Slike/materijal.jpg" alt="Materijal 1">
+          <p>Математика за студенте Грађевинског факултета, уводно предавање</p>
+        </a>
+        <a href="https://web1.grf.bg.ac.rs/p/learning/predavanje_02_10_2023_1696618565698.pdf" target="_blank" class="material-item">
+          <img src="Slike/materijal.jpg" alt="Materijal 2">
+          <p>Системи база података, уводно предавање</p>
+        </a>
+        <a href="https://web1.grf.bg.ac.rs/p/learning/uvodno_predavanje_1727946246366.pdf" target="_blank" class="material-item">
+          <img src="Slike/materijal.jpg" alt="Materijal 3">
+          <p>Рачунарска геометрија са 3Д моделовањем, уводно предавање</p>
+        </a>
+        <a href="https://web1.grf.bg.ac.rs/%7Emilos/" target="_blank" class="material-item">
+          <img src="Slike/materijal.jpg" alt="Materijal 4">
+          <p>Основе програмирања у Пајтону, Милош А. Ковачевић</p>
+        </a>
+        <a href="https://web1.grf.bg.ac.rs/p/learning/prvo_predavanje_2023_1678182725051.pdf" target="_blank" class="material-item">
+          <img src="Slike/materijal.jpg" alt="Materijal 5">
+          <p>Анализа података у Пајтону, уводно предавање</p>
+        </a>
+        <a href="https://web1.grf.bg.ac.rs/p/learning/prvo_predavanje_2023_1678182495036.pdf" target="_blank" class="material-item">
+          <img src="Slike/materijal.jpg" alt="Materijal 6">
+          <p>Објектно оријентисано програмирање, уводно предавање</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Pitanja -->
+    <section id="pitanja">
+      <h2>Честа питања</h2>
+      <div class="req">
+        <div class="req-item">
+          <input type="checkbox" id="q1">
+          <label class="req-question" for="q1">Како могу приступити сајту Грађевинског факултета?</label>
+          <div class="req-answer">
+            Можете приступити помоћу следећег линка: 
+            <a href="https://web1.grf.bg.ac.rs/home" target="_blank">https://web1.grf.bg.ac.rs/home</a>
+          </div>
+        </div>
+        <div class="req-item">
+          <input type="checkbox" id="q2">
+          <label class="req-question" for="q2">Како на најбољи начин да научим програмирање?</label>
+          <div class="req-answer">
+            Препоручујемо књигу професора Милоша Ковачевића: <em>Основе програмирања у Пајтону</em>, која је доступна у секцији „Материјали“.
+          </div>
+        </div>
+        <div class="req-item">
+          <input type="checkbox" id="q3">
+          <label class="req-question" for="q3">Како приступити материјалима?</label>
+          <div class="req-answer">
+            Сви материјали су доступни у секцији „Материјали“ на платформи.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt">
+      <h2>Контакт</h2>
+      <div class="kontakt-container">
+        <div class="kontakt-info">
+          <p>За сва питања, пишите нам на:</p>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=edukacija@gmail.com"
+            target="_blank"
+            rel="noopener"
+            class="mail"
+            >📧 edukacija@gmail.com</a>
+          <p>📍 Булевар краља Александра 73, Београд</p>
+          <p>☎ +381 11 123 456</p>
+        </div>
+        <div class="kontakt-mapa">
+          <div id="moja-mapa"></div>
+        </div>
+      </div>
+    </section>
+      <!-- Footer -->
+<footer>
+  <p>Едукативна платформа студената геодетског одсека, 2025.</p>
+  <div class="footer-links">
+    <a href="03_onama.html"target="_blank">О нама</a>
+    <a href="04_galerija.html"target="_blank">Галерија</a>
+  </div>
+</footer>
+  </main>
+
+
+  <!-- JS -->
+  <script src="02_kod.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="02_kod2.js"></script>
+  <script>
+

@@ -1,0 +1,55 @@
+/* ================== O nama sekcija ================== */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.onama-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: url("Slike/onama.jpg") no-repeat center center;
+  background-size: cover;
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+.onama-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35);
+}
+
+.onama-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.onama-content img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.onama-content h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.onama-content p {
+  font-size: 1.2rem;
+  margin: 0;
+}

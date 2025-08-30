@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registracija</title>
+    <link rel="stylesheet" href="01_register.css" />
+    <script src="01_register.js" defer></script>
+  </head>
+  <body>
+    <div class="register-box">
+      <h2>Регистрација</h2>
+      <form id="registerForm">
+        <div class="input-box">
+          <input type="text" id="firstname" placeholder="Име" />
+          <input type="text" id="lastname" placeholder="Презиме" />
+        </div>
+        <div class="input-box">
+          <input type="text" id="username" placeholder="Корисничко име" />
+        </div>
+        <div class="input-box">
+          <input type="email" id="email" placeholder="Емаил" />
+        </div>
+        <div class="input-box">
+          <input type="password" id="password" placeholder="Лозинка" />
+          <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Потврди лозинку"
+          />
+        </div>
+        <div class="input-box date-gender">
+          <input type="date" id="birthdate" />
+          <div class="gender">
+            <label
+              ><input type="radio" name="gender" value="Мушки" /> Мушки</label
+            >
+            <label
+              ><input type="radio" name="gender" value="Женски" /> Женски</label
+            >
+          </div>
+        </div>
+        <button type="submit">Креирај налог</button>
+        <p id="registerError" class="error-msg"></p>
+      </form>
+    </div>
+
+    <div id="successModal" class="modal">
+      <div class="modal-content">
+        <h3>Успешно сте направили налог!</h3>
+        <button id="closeModal">OK</button>
+      </div>
+    </div>
+  </body>
+</html>
